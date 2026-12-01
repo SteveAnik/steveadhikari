@@ -458,8 +458,8 @@ body {
 
 .hero-content {
     padding: 2rem;
-    padding-top: clamp(4.5rem, 9vh, 7rem);
-    padding-bottom: 3rem;
+    padding-top: clamp(6rem, 15vh, 10rem);
+    padding-bottom: 0;
     max-width: 1200px;
     margin: 0 auto;
     width: 90%;
